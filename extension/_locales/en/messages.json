@@ -1,0 +1,155 @@
+{
+  "lang": {
+    "message": "en"
+  },
+  "appName": {
+    "message": "Let Go: Profile Blocker"
+  },
+  "appDesc": {
+    "message": "Stop checking the X, Instagram and TikTok profiles that steal your peace. You get a calm photo and a kind note instead."
+  },
+  "wallTitle": {
+    "message": "You chose to stop seeing this profile."
+  },
+  "wallWhy": {
+    "message": "Let Go hid it because it's on your list."
+  },
+  "wallHome": {
+    "message": "Back to home"
+  },
+  "wallClose": {
+    "message": "Close tab"
+  },
+  "countZero": {
+    "message": "Ready when you are."
+  },
+  "countOne": {
+    "message": "You chose your peace once."
+  },
+  "countMany": {
+    "message": "You chose your peace $N$ times.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "listTitle": {
+    "message": "Your list"
+  },
+  "addLabel": {
+    "message": "Username or profile link"
+  },
+  "addPlaceholder": {
+    "message": "@username or link"
+  },
+  "addButton": {
+    "message": "Add"
+  },
+  "badHandle": {
+    "message": "Check the username or the link."
+  },
+  "hiddenZero": {
+    "message": "Nobody on your list."
+  },
+  "hiddenOne": {
+    "message": "1 profile hidden"
+  },
+  "hiddenMany": {
+    "message": "$N$ profiles hidden",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "showNames": {
+    "message": "Show names"
+  },
+  "hideNames": {
+    "message": "Hide names"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "keep": {
+    "message": "Keep hidden"
+  },
+  "confirmLabel": {
+    "message": "Confirmation phrase"
+  },
+  "unlockPhrase": {
+    "message": "i choose my peace"
+  },
+  "confirmPrompt": {
+    "message": "To see this profile again, type “$P$”.",
+    "placeholders": {
+      "p": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongPhrase": {
+    "message": "That's not it. Type “$P$”.",
+    "placeholders": {
+      "p": {
+        "content": "$1"
+      }
+    }
+  },
+  "notesTitle": {
+    "message": "Your own notes"
+  },
+  "notesHelp": {
+    "message": "They'll be handwritten on the photos, mixed in with ours."
+  },
+  "noteLabel": {
+    "message": "Your note"
+  },
+  "notePlaceholder": {
+    "message": "A note to yourself"
+  },
+  "previewButton": {
+    "message": "See a photo"
+  },
+  "openTitle": {
+    "message": "Stop seeing this profile"
+  },
+  "openHelp": {
+    "message": "The one open on $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1"
+      }
+    }
+  },
+  "addTitle": {
+    "message": "Add a profile"
+  },
+  "whereLabel": {
+    "message": "On which apps?"
+  },
+  "pickSite": {
+    "message": "Choose at least one app."
+  },
+  "badOn": {
+    "message": "This username can't exist on $APP$.",
+    "placeholders": {
+      "app": {
+        "content": "$1"
+      }
+    }
+  },
+  "added": {
+    "message": "Hidden."
+  },
+  "already": {
+    "message": "Already hidden."
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "full": {
+    "message": "Your list is full. Remove someone first."
+  }
+}

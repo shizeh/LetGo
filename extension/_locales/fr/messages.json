@@ -1,0 +1,155 @@
+{
+  "lang": {
+    "message": "fr"
+  },
+  "appName": {
+    "message": "Let Go : bloqueur de profils"
+  },
+  "appDesc": {
+    "message": "Arrête de regarder les profils X, Instagram et TikTok qui te volent ta paix. À la place : une belle photo et un mot gentil."
+  },
+  "wallTitle": {
+    "message": "Tu ne voulais plus voir ce profil."
+  },
+  "wallWhy": {
+    "message": "Let Go le cache parce que tu l'as ajouté à ta liste."
+  },
+  "wallHome": {
+    "message": "Retour à l'accueil"
+  },
+  "wallClose": {
+    "message": "Fermer l'onglet"
+  },
+  "countZero": {
+    "message": "C'est prêt."
+  },
+  "countOne": {
+    "message": "Tu as choisi ta paix une fois."
+  },
+  "countMany": {
+    "message": "Tu as choisi ta paix $N$ fois.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "listTitle": {
+    "message": "Ta liste"
+  },
+  "addLabel": {
+    "message": "Pseudo ou lien du profil"
+  },
+  "addPlaceholder": {
+    "message": "@pseudo ou lien"
+  },
+  "addButton": {
+    "message": "Ajouter"
+  },
+  "badHandle": {
+    "message": "Vérifie le pseudo ou le lien."
+  },
+  "hiddenZero": {
+    "message": "Personne dans ta liste."
+  },
+  "hiddenOne": {
+    "message": "1 profil caché"
+  },
+  "hiddenMany": {
+    "message": "$N$ profils cachés",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "showNames": {
+    "message": "Afficher les noms"
+  },
+  "hideNames": {
+    "message": "Masquer les noms"
+  },
+  "remove": {
+    "message": "Retirer"
+  },
+  "keep": {
+    "message": "Laisser caché"
+  },
+  "confirmLabel": {
+    "message": "Phrase de confirmation"
+  },
+  "unlockPhrase": {
+    "message": "je choisis ma paix"
+  },
+  "confirmPrompt": {
+    "message": "Pour revoir ce profil, recopie « $P$ ».",
+    "placeholders": {
+      "p": {
+        "content": "$1"
+      }
+    }
+  },
+  "wrongPhrase": {
+    "message": "Ce n'est pas ça. Recopie « $P$ ».",
+    "placeholders": {
+      "p": {
+        "content": "$1"
+      }
+    }
+  },
+  "notesTitle": {
+    "message": "Tes propres mots"
+  },
+  "notesHelp": {
+    "message": "Ils seront écrits à la main sur les photos, mélangés aux nôtres."
+  },
+  "noteLabel": {
+    "message": "Ton mot"
+  },
+  "notePlaceholder": {
+    "message": "Un mot pour toi"
+  },
+  "previewButton": {
+    "message": "Voir une photo"
+  },
+  "openTitle": {
+    "message": "Ne plus voir ce profil"
+  },
+  "openHelp": {
+    "message": "Celui qui est ouvert sur $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1"
+      }
+    }
+  },
+  "addTitle": {
+    "message": "Ajouter un profil"
+  },
+  "whereLabel": {
+    "message": "Sur quels réseaux ?"
+  },
+  "pickSite": {
+    "message": "Choisis au moins un réseau."
+  },
+  "badOn": {
+    "message": "Ce pseudo ne peut pas exister sur $APP$.",
+    "placeholders": {
+      "app": {
+        "content": "$1"
+      }
+    }
+  },
+  "added": {
+    "message": "C'est caché."
+  },
+  "already": {
+    "message": "Déjà caché."
+  },
+  "undo": {
+    "message": "Annuler"
+  },
+  "full": {
+    "message": "Ta liste est pleine. Retire d'abord quelqu'un."
+  }
+}
