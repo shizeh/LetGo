@@ -2,7 +2,7 @@
 
 <img src="docs/logo.png" width="140" alt="Let Go">
 
-# Let Go
+# Let Go: Profile Blocker
 
 **Stop checking the profiles that steal your peace.<br>You get a calm photo and a kind note instead.**
 
