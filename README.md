@@ -73,7 +73,7 @@
 
 - **It works on a computer, not in the phone apps.** Extensions can’t change what the Instagram, TikTok or X apps show.
 - **Nobody is told.** Let Go only changes what you see. It doesn’t block, mute or unfollow anyone on your account.
-- **Privacy.** No account, no tracking, no server. Your list and your notes stay in your browser, which may sync them between your own devices. [Read the privacy policy](https://claude.ai/artifact/WgJyDBRfQeLpBLijSE73yj).
+- **Privacy.** No account, no tracking, no server. Your list and your notes stay in your browser, which may sync them between your own devices.
 - **Sites change.** X, Instagram and TikTok update their pages often, so a post can slip through one day. If it does, open an [issue](../../issues) and say where you saw it. Hide the names in your screenshot first.
 
 <details>
